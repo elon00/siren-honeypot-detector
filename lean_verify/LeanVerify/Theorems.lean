@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms siren_honeypot_detector_reentrancy_blocked
+#print axioms siren_honeypot_detector_underpaid_rejected
+#print axioms siren_honeypot_detector_zero_owner_rejected
+#print axioms siren_honeypot_detector_mint_preserves_cap
+#print axioms siren_honeypot_detector_mint_conserves_supply_diff
+end LeanVerify
